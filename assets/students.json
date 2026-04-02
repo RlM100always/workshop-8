@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "course": "ICT107",
+    "grade": "A"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "course": "ICT107",
+    "grade": "B+"
+  },
+  {
+    "id": 3,
+    "name": "Carol White",
+    "course": "ICT107",
+    "grade": "A-"
+  },
+  {
+    "id": 4,
+    "name": "David Lee",
+    "course": "ICT107",
+    "grade": "B"
+  }
+]
